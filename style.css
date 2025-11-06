@@ -1,0 +1,39 @@
+a {
+  color: #007BFF;
+}
+a:hover {
+    color: yellow;
+}
+a:visited {
+    color:yellowgreen
+}
+a:active {
+    color: aquamarine;
+}
+button:hover {
+    background-color: darkblue;
+}
+button:active {
+    background-color: rgb(2, 2, 95);
+    transform: scale(0.95);
+}
+input:focus {
+  border-color: rgb(5, 255, 68); 
+  background-color: rgb(202, 194, 194);
+  border-radius: 4px;
+}
+.card {
+  border: 2px solid #bbbaba;    
+  border-radius: 8px;                         
+  background-color: #f9f9f9;   
+}
+.card h3 {
+  background-color: #007BFF;     
+  border-radius: 6px;
+}
+.card p {
+  color: #333;                             
+}
+.card p:hover {
+  color: yellow;
+}
